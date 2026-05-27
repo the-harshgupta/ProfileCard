@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    overflow: hidden;
+}
+
+.profile-card {
+    width: 380px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    transition: 0.4s ease;
+    position: relative;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+.card-header {
+    height: 140px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    position: relative;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -65px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-body {
+    padding: 85px 30px 35px;
+    text-align: center;
+    color: white;
+}
+
+.card-body h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.designation {
+    color: #60a5fa;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #d1d5db;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+}
+
+.stats div {
+    text-align: center;
+    flex: 1;
+}
+
+.stats h3 {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.stats p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-icons a {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #2563eb;
+    transform: translateY(-5px);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.follow-btn {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+}
+
+.follow-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.message-btn {
+    border: 2px solid #60a5fa;
+    color: #60a5fa;
+}
+
+.message-btn:hover {
+    background: #60a5fa;
+    color: white;
+}
+
+.glow {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #2563eb;
+    border-radius: 50%;
+    filter: blur(120px);
+    top: -50px;
+    right: -50px;
+    opacity: 0.4;
+}
